@@ -1,0 +1,146 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; min-height: 15.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;I love you Sachin ❤️&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Tailwind --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Confetti --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"&gt;&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #ff9a9e, #fad0c4);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Floating hearts */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.heart {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #ff4d6d;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: floatUp linear infinite;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.8;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes floatUp {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0% {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>transform: translateY(100vh) scale(0.8);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>opacity: 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>100% {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>transform: translateY(-10vh) scale(1.4);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Typing cursor */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cursor {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-color: #ff4d6d;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: blink 1s infinite;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-left: 3px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes blink {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0%, 50%, 100% { opacity: 1; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>25%, 75% { opacity: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body class="min-h-screen flex items-center justify-center px-4 relative"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Floating hearts container --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div id="hearts-container" class="fixed inset-0 pointer-events-none overflow-hidden z-0"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Main Card --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="bg-white shadow-2xl rounded-2xl p-6 sm:p-8 max-w-md w-full text-center z-10 relative"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1 class="text-3xl sm:text-4xl font-extrabold text-pink-500 mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>❤️ You are the love of my life ❤️</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p id="typing-text" class="text-base sm:text-lg text-gray-700 mb-6"&gt;&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="text-5xl sm:text-6xl mb-6"&gt;❤️ ❤️ ❤️&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="text-gray-600 italic text-sm sm:text-base"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>- Your dear Chunu</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="celebrate()" class="mt-6 px-6 py-3 bg-pink-500 text-white rounded-xl shadow hover:bg-pink-600 transition w-full sm:w-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Click for a Surprise ❤️</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p id="surprise" class="mt-4 text-lg sm:text-xl font-semibold text-purple-600 hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>You are my whole world ❤️ ❤️</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Typing animation</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const message = "You bring so much happiness and smile in my life. I am so proud of you and us. Let’s continue to grow together and be better everyday.";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const typingElement = document.getElementById("typing-text");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let index = 0;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function typeEffect() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (index &lt; message.length) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>typingElement.innerHTML += message.charAt(index);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>index++;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(typeEffect, 40);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>typeEffect();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Confetti</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function celebrate() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('surprise').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>confetti({</p>
+<p class="p1"><span class="Apple-converted-space">        </span>particleCount: 150,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>spread: 70,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>origin: { y: 0.6 }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Floating hearts generator</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function createHeart() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const heart = document.createElement("div");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heart.classList.add("heart");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heart.innerHTML = "❤️";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heart.style.left = Math.random() * 100 + "vw";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heart.style.fontSize = 15 + Math.random() * 25 + "px";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heart.style.animationDuration = 4 + Math.random() * 3 + "s";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("hearts-container").appendChild(heart);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>heart.remove();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}, 7000);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>setInterval(createHeart, 400);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
